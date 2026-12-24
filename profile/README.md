@@ -1,1 +1,1 @@
-<img width="1983" height="793" alt="ChatGPT Image Aug 4, 2026, 09_56_55 PM" src="https://github.com/user-attachments/assets/1a972c9c-3298-4be9-80af-05e6d5d3ab40" />
+<img width="2400" height="960" alt="PEXT-GitHub-ASCII" src="https://github.com/user-attachments/assets/ec99261a-81c6-41bb-acf1-3e144bd73ee5" />
